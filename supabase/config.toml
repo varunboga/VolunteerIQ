@@ -1,0 +1,7 @@
+project_id = "biepdydvfqoehhdfhbkv"
+
+[functions.match-volunteers]
+verify_jwt = true
+
+[functions.impact-summary]
+verify_jwt = true
